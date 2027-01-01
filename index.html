@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GAB bakery – řemeslná pekárna v Hodoníně</title>
+<meta name="description" content="Kváskový chléb, focaccia, cruffiny a výběrová káva na Masarykově náměstí v Hodoníně. Rezervujte si pečivo, než se vyprodá.">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#211713">
+<meta property="og:title" content="GAB bakery: rezervujte si pečivo, než se vyprodá"><meta property="og:description" content="Řemeslná pekárna v Hodoníně"><meta property="og:image" content="https://ondrahornicky-cpu.github.io/gab-bakery/img/i-chleb.webp">
+<style>
+@font-face{font-family:H;src:url(fonts/h.woff2);font-weight:700;font-display:swap;unicode-range:U+0000-00FF,U+2013-2014,U+2018-201E,U+2026}
+@font-face{font-family:H;src:url(fonts/h-ext.woff2);font-weight:700;font-display:swap;unicode-range:U+0100-02FF}
+@font-face{font-family:T;src:url(fonts/t.woff2);font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+2013-2014,U+2018-201E,U+2026}
+@font-face{font-family:T;src:url(fonts/t-ext.woff2);font-weight:400 700;font-display:swap;unicode-range:U+0100-02FF}
+:root{--ink:#211713;--soft:#66564d;--line:#ddd6d1;--red:#b3202b;--redd:#8f1620;--gr:#24382d;--mist:#f2f3f0}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding:80px 0 90px}
+body{margin:0;font:400 18px/1.55 T,system-ui,sans-serif;color:var(--ink);background:#fff}
+h1,h2{font-family:H,Georgia,serif;font-weight:700;line-height:1.08;margin:0;text-wrap:balance}h1{font-size:clamp(38px,5.3vw,70px)}h2{font-size:clamp(31px,4vw,50px)}
+h3{font:700 20px/1.3 T,sans-serif;margin:0}p{margin:0}a{color:inherit}img{display:block;max-width:100%;height:auto}button{font:inherit;color:inherit;cursor:pointer}
+.w{max-width:1180px;margin:auto;padding:0 20px}:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:4px}
+.note{background:var(--red);color:#fff;text-align:center;padding:9px 16px;font-weight:600;font-size:16px}
+header{position:sticky;top:0;z-index:9;background:var(--ink);color:#fff}header .w{display:flex;align-items:center;gap:28px;height:68px}header .l{margin-right:auto}header img{height:48px;width:auto}
+nav{display:flex;gap:26px}nav a{text-decoration:none;font-weight:600;font-size:16.5px}nav a:hover{text-decoration:underline;text-underline-offset:5px}.tel{font-weight:700;text-decoration:none;white-space:nowrap}
+.hero{background:linear-gradient(90deg,#211713e0,#21171399),url(img/bochniky.webp) 50% 42%/cover;color:#fff;padding:54px 0 60px}
+.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:56px;align-items:center}
+.fr{position:relative;padding:54px 0 0 34px}.fr:before{content:"";position:absolute;left:0;top:0;width:62%;height:78%;border:solid #fff;border-width:4px 4px 0 4px;clip-path:polygon(0 0,100% 0,100% 42px,20px 42px,20px 100%,0 100%)}
+.fr h1{position:relative}.fr p{margin:20px 0 0;font-size:20px;max-width:27em}
+.card{background:#fff;color:var(--ink);padding:24px;border-radius:6px}.card h2{font-size:29px;margin-bottom:16px}
+.days{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:8px}.days button{border:1.5px solid var(--line);background:#fff;border-radius:6px;min-height:62px;line-height:1.2;font-weight:600}.days small{display:block;font-weight:400;font-size:15px}
+.days [aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.it{display:grid;grid-template-columns:96px 1fr auto;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}.it img{width:96px;height:72px;object-fit:cover;border-radius:4px}
+.it h3{font-size:18px}.dots{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0 2px;max-width:170px}.dots i{width:10px;height:10px;border-radius:50%;background:#cfa06a}.dots i.g{background:#e7e1dc}.dots i.m{background:var(--red)}
+.it small{font-size:15px;color:var(--soft)}.q{display:flex;align-items:center;gap:4px}.q button{width:44px;height:44px;border:1.5px solid var(--line);background:#fff;border-radius:50%;font-size:22px;line-height:1;font-weight:600}.q button:hover:not(:disabled){border-color:var(--red);color:var(--red)}.q button:disabled{opacity:.35;cursor:default}.q b{min-width:22px;text-align:center}
+fieldset{border:0;margin:16px 0;padding:0;min-width:0}legend{padding:0;margin-bottom:6px;font-weight:700}.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.seg label{position:relative}.seg input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.seg span{display:grid;place-items:center;min-height:46px;border:1.5px solid var(--line);border-radius:6px}.seg input:checked+span{background:var(--ink);border-color:var(--ink);color:#fff;font-weight:600}.seg input:focus-visible+span{outline:3px solid var(--red);outline-offset:2px}
+.btn{display:flex;align-items:center;justify-content:center;min-height:54px;padding:8px 20px;background:var(--red);color:#fff;border:0;border-radius:6px;font-weight:700;text-decoration:none;text-align:center}.btn:hover{background:var(--redd)}.btn.off{background:#e7e1dc;color:#5f524a;pointer-events:none}.btn.o{background:#fff;color:var(--ink);border:1.5px solid var(--ink)}.btn.o:hover{background:var(--mist)}
+.sm{font-size:15.5px;color:var(--soft);margin-top:10px}
+section{padding:88px 0}.st .w{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:center}.st img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px}.st p{margin-top:18px;max-width:34em}
+.qt{background:var(--gr);color:#fff}.qt .w{display:grid;grid-template-columns:1.6fr 1fr;gap:60px;align-items:center}blockquote{margin:0;font:700 clamp(28px,3.7vw,46px)/1.2 H,serif;text-wrap:balance}blockquote cite{display:block;font:400 18px/1.5 T,sans-serif;margin-top:20px}.qt .r p+p{margin-top:16px;padding-top:16px;border-top:1px solid #5b7264}.qt b{display:block;font-size:20px}
+.how ol{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;list-style:none;padding:0;margin:36px 0 0}.how img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:6px}.how h3{margin:14px 0 2px}.how li p{color:var(--soft);line-height:1.45}
+.vis{background:var(--mist)}.vis .w{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}.vis p{margin-top:16px}table{border-collapse:collapse;width:100%}td{padding:12px 0;border-bottom:1px solid var(--line)}td:last-child{text-align:right;font-weight:700}.two{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:26px;max-width:440px}
+footer{background:var(--ink);color:#d9cfc9;padding:28px 0;font-size:16px}.bar{display:none}
+@media(max-width:940px){nav{display:none}.hero .w,.st .w,.qt .w,.vis .w{grid-template-columns:minmax(0,1fr);gap:34px}.hero{padding:34px 0 40px}.fr{padding:40px 0 0 24px}.fr:before{clip-path:polygon(0 0,100% 0,100% 32px,14px 32px,14px 100%,0 100%)}.fr p{font-size:18px;margin-top:14px}section{padding:60px 0}.st img{aspect-ratio:1/1;object-position:50% 20%}
+.how ol{display:flex;overflow-x:auto;margin:26px -20px 0;padding:0 20px 8px;scroll-snap-type:x proximity;scroll-padding:20px}.how li{flex:0 0 230px;scroll-snap-align:start}
+.bar{display:grid;grid-template-columns:1fr 1.5fr;gap:8px;position:fixed;inset:auto 0 0;z-index:9;background:#fff;border-top:1px solid var(--line);padding:8px 12px calc(8px + env(safe-area-inset-bottom))}.bar .btn{min-height:48px}footer{padding-bottom:100px}}
+@media(max-width:480px){.card{padding:18px 14px}.it{grid-template-columns:72px 1fr auto;gap:10px}.it img{width:72px;height:72px}.q{gap:0}.q button{width:42px;height:42px}.w{padding:0 16px}.how ol{margin-inline:-16px;padding-inline:16px;scroll-padding:16px}.days button{font-size:16px}.note{font-size:15px}.hero .w{padding:0 12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<p class="note" id="note" hidden>Do 11. ledna máme zavřeno. Na úterý 12. ledna už si můžete rezervovat.</p>
+<header><div class="w"><a class="l" href="#top"><img src="img/logo.webp" width="420" height="332" alt="GAB bakery, řemeslná pekárna"></a><nav aria-label="Hlavní menu"><a href="#my">Kdo peče</a><a href="#jak">Jak pečeme</a><a href="#kudy">Kde nás najdete</a></nav><a class="tel" href="tel:+420776665837">776 665 837</a></div></header>
+<main id="top"><div class="hero"><div class="w">
+<div class="fr"><h1>Rezervujte si pečivo, než se vyprodá</h1><p>Pečeme ručně a v omezeném počtu. Vyberte si den a kousky, my vám je dáme stranou.</p></div>
+<div class="card" id="rez"><h2>Co vám máme upéct?</h2><div class="days" id="days" role="group" aria-label="Den vyzvednutí"></div><div id="items"></div>
+<fieldset><legend>Kdy se stavíte?</legend><div class="seg"><label><input type="radio" name="t" value="do 9:00" checked><span>do 9:00</span></label><label><input type="radio" name="t" value="9:00–12:00"><span>9–12</span></label><label><input type="radio" name="t" value="12:00–16:00"><span>12–16</span></label></div></fieldset>
+<a class="btn off" id="go" aria-disabled="true">Vyberte si pečivo</a><p class="sm">Otevře se vám hotová SMS, stačí ji odeslat. Nabídka a počty kusů jsou v této ukázce jen příklad.</p></div>
+</div></div>
+
+<section class="st" id="my"><div class="w"><img src="img/spolu.webp" width="900" height="1353" loading="lazy" alt="Míša a Míra Glozovi s bochníky v pekárně"><div><h2>Míra a Míša</h2><p>Potkali se v michelinské restauraci. Míra v nich několik let vařil, Míša se starala o hosty. Pak oba opustili svoje jistoty a začali péct chleba.</p><p>11. září 2024 poprvé otevřeli pekárnu mezi vinicemi v Čejkovicích. Od jara 2026 pečou v Hodoníně, kde jim vidíte přímo pod ruce a můžete si sednout na výběrovou kávu.</p><p>Do kváskového chleba patří voda, mouka, sůl a kvásek. Nic průmyslového.</p></div></div></section>
+
+<section class="qt"><div class="w"><blockquote>„…k nejlepším nejenom na jižní Moravě, ale vůbec v Česku.“<cite>Lukáš Hejlík, Gastromapa, říjen 2026</cite></blockquote><div class="r"><p><b>Gourmet Jižní Morava</b>Ve výběru už druhým rokem</p><p><b>Gastromapa Lukáše Hejlíka</b>Návštěva v srpnu 2026</p></div></div></section>
+
+<section class="how" id="jak"><div class="w"><h2>Každý bochník projde rukama</h2><ol><li><img src="img/k1.webp" width="640" height="962" loading="lazy" alt="Vysypávání ošatky moukou"><h3>Ošatka</h3><p>Vysypeme ji moukou, aby těsto pustila.</p></li><li><img src="img/k2.webp" width="640" height="962" loading="lazy" alt="Ruční vyřezávání klasu do těsta"><h3>Klas</h3><p>Kreslíme ho do těsta ručně.</p></li><li><img src="img/k3.webp" width="640" height="962" loading="lazy" alt="Vytahování chleba z pece"><h3>Pec</h3><p>Její velikost určuje, kolik toho stihneme.</p></li><li><img src="img/k4.webp" width="640" height="962" loading="lazy" alt="Zdobení sladkého pečiva krémem"><h3>Krém</h3><p>Všechny si Míra dělá sám.</p></li></ol></div></section>
+
+<section class="vis" id="kudy"><div class="w"><div><h2>Pasáž Beška, Hodonín</h2><p>Masarykovo náměstí 259/13, 695 01 Hodonín.<br>Zaparkujete u Ira.</p><p><a href="tel:+420776665837">776 665 837</a><br><a href="mailto:glozbakery@gmail.com">glozbakery@gmail.com</a></p><div class="two"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Masarykovo+n%C3%A1m.+259%2F13+Hodon%C3%ADn" target="_blank" rel="noopener">Navigovat</a><a class="btn o" href="https://www.instagram.com/gab_bakery_/" target="_blank" rel="noopener">Instagram</a></div></div>
+<table><tbody><tr><td>Úterý</td><td>8:30 – 16:00</td></tr><tr><td>Středa</td><td>7:30 – 16:00</td></tr><tr><td>Čtvrtek</td><td>7:30 – 16:00</td></tr><tr><td>Pátek</td><td>7:30 – 16:00</td></tr><tr><td>Sobota až pondělí</td><td>zavřeno</td></tr></tbody></table></div></section></main>
+<footer><div class="w">GAB bakery, Miroslav Gloz, Hodonín<br>Toto je návrh nového webu.</div></footer>
+<div class="bar"><a class="btn o" href="tel:+420776665837">Zavolat</a><a class="btn" href="#rez">Rezervovat</a></div>
+<script>
+const $=i=>document.getElementById(i),I=[['Kváskový chléb','chleb',12,[9,5,7,3],['chléb','chleby','chlebů']],['Focaccia','focaccia',10,[4,6,2,5],['focaccia','focaccie','focaccií']],['Cruffin','cruffin',12,[3,8,6,1],['cruffin','cruffiny','cruffinů']],['Sladká rolka','rolka',12,[6,0,9,4],['sladká rolka','sladké rolky','sladkých rolek']]],
+DN=['neděle','pondělí','úterý','středa','čtvrtek','pátek','sobota'],DS=['Ne','Po','Út','St','Čt','Pá','So'],AK={2:'v úterý',3:'ve středu',4:'ve čtvrtek',5:'v pátek'};
+const now=new Date(),op=new Date(2027,0,12);let d=new Date(now.getFullYear(),now.getMonth(),now.getDate()+1);if(d<op)d=new Date(op);$('note').hidden=now>=op;
+const D=[];while(D.length<4){if(d.getDay()>1&&d.getDay()<6)D.push(new Date(d));d.setDate(d.getDate()+1)}
+let a=0,c=[0,0,0,0];const pl=(n,f)=>n==1?f[0]:n<5?f[1]:f[2];
+function R(){const n=c.reduce((x,y)=>x+y);$('days').innerHTML=D.map((x,i)=>`<button type="button" data-d="${i}" aria-pressed="${i==a}">${DS[x.getDay()]}<small>${x.getDate()}. ${x.getMonth()+1}.</small></button>`).join('');
+$('items').innerHTML=I.map((p,i)=>{const f=p[3][a],l=f-c[i];return `<div class="it"><img src="img/i-${p[1]}.webp" width="96" height="72" alt=""><div><h3>${p[0]}</h3><div class="dots" aria-hidden="true">${Array.from({length:p[2]},(_,k)=>`<i class="${k<c[i]?'m':k<f?'':'g'}"></i>`).join('')}</div><small>${f?l?'Zbývá '+l:'Poslední jsou vaše':'Rozebráno'}</small></div><div class="q"><button type="button" data-i="${i}" data-v="-1" aria-label="Ubrat: ${p[0]}"${c[i]?'':' disabled'}>−</button><b>${c[i]}</b><button type="button" data-i="${i}" data-v="1" aria-label="Přidat: ${p[0]}"${l?'':' disabled'}>+</button></div></div>`}).join('');
+const g=$('go'),x=D[a];g.classList.toggle('off',!n);g.setAttribute('aria-disabled',!n);if(n){const L=I.map((p,i)=>c[i]?c[i]+' '+pl(c[i],p[4]):'').filter(Boolean).join(', ');g.textContent=`Rezervovat ${n} ${pl(n,['kousek','kousky','kousků'])} ${AK[x.getDay()]}`;g.href='sms:+420776665837?&body='+encodeURIComponent(`Dobrý den, prosím o rezervaci na ${DN[x.getDay()].replace('středa','středu')} ${x.getDate()}. ${x.getMonth()+1}.: ${L}. Stavím se ${document.querySelector('[name=t]:checked').value.replace(/^(\d)/,'mezi $1').replace('–',' a ')}. Děkuji.`)}else{g.textContent='Vyberte si pečivo';g.removeAttribute('href')}}
+$('days').onclick=e=>{const b=e.target.closest('[data-d]');if(b){a=+b.dataset.d;c=c.map((v,i)=>Math.min(v,I[i][3][a]));R();$('days').children[a].focus()}};
+$('items').onclick=e=>{const b=e.target.closest('[data-i]');if(b){const i=b.dataset.i,v=b.dataset.v;c[i]+=+v;R();$('items').querySelector(`[data-i="${i}"][data-v="${v}"]`).focus()}};
+$('rez').addEventListener('change',R);R();
+</script></body></html>
